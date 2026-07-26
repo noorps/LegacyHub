@@ -26,12 +26,11 @@ the agent searches the organization's sources, returns the relevant answer with 
 
 ## how it works
 
-- **copilot studio** provides the conversational agent and understands what an officer is asking for
-- **sharepoint** stores documents, vendor records, handoff tasks, and organization-specific dashboards
-- **power automate** connects the agent to backend workflows and updates operational data
-- **tenant separation** keeps each organization's information inside its own workspace
+the workspace lives in sharepoint, where each organization keeps its documents, vendor history, handoff tasks, and active projects. copilot studio gives officers a conversational way to search that information, while power automate handles the background work when something needs to be updated.
 
-the goal is not another chatbot floating beside the real work. legacyhub connects the conversation back to the boards and records that the next team will inherit.
+i did not want to make another chatbot that floats beside the actual work and forgets everything afterward. the useful part is that a conversation can lead back to the board, document, or record that the next team will inherit.
+
+each organization has its own space, so one club's history does not get mixed into another club's answers.
 
 ## see it in action
 
@@ -43,16 +42,9 @@ the goal is not another chatbot floating beside the real work. legacyhub connect
   <img src="legacyhub4.png" alt="legacyhub agent retrieving a shirt vendor and citing its sources" width="900">
 </p>
 
-in the example above, the agent finds a previous shirt vendor, pulls the contact and pricing history, and cites the records it used. the answer stays useful because an officer can trace it back to the source instead of trusting a mystery response.
+say a new treasurer needs to order shirts but nobody remembers which vendor the club used. they can ask legacyhub, get the old contact, quote, discount notes, and source documents, then decide whether to use that vendor again.
 
-## what it can help with
-
-- preserve officer handoff notes from year to year
-- retrieve vendor contacts, quotes, and past purchasing decisions
-- track active projects and organizational priorities
-- surface historical context without manually searching every folder
-- keep information separated across different campus organizations
-- turn natural-language requests into updates to the shared workspace
+that is the kind of small question that normally turns into an hour of searching or texting graduated officers. legacyhub is meant to make it a two-minute handoff instead.
 
 ## built with
 
